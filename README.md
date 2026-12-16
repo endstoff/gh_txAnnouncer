@@ -10,3 +10,5 @@ You can find the Notification I used here: [ScriptiqNet](https://scriptiq-networ
 ## Check out our other Scripts!
 - **[[PAID] Vehicle Registration](https://forum.cfx.re/t/release-paid-vehicle-registration/3889915)**
 - **[[FREE] Advertising](https://forum.cfx.re/t/release-free-advertising-script/3876142)**
+
+https://github.com/endstoff/gh_txAnnouncer
